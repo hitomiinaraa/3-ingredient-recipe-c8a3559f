@@ -9,3 +9,4 @@ const line =
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", "utf8");
+// Dusk in a small kitchen, and the table waiting patiently for whoever comes home hungry.
